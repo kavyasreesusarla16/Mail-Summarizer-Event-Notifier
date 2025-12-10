@@ -1,0 +1,5 @@
+{
+  "name": "Mail & Calendar Summarizer",
+  "description": "An application that summarizes emails and integrates with Google Calendar to display events.",
+  "requestFramePermissions": []
+}
